@@ -25,21 +25,21 @@ Mon expérience en développement Front-End avec JavaScript, TypeScript, React e
 
 ### 🧪 Projets QA en vedette
 
-**[🧾 SauceDemo — Portfolio de tests manuels](https://github.com/matheusandrei/saucedemo-tests-qa-manuels)**
+**[🧾 SauceDemo — Tests QA manuels](https://github.com/matheusandrei/saucedemo-tests-qa-manuels)**
 
 Projet de tests fonctionnels manuels basé sur les principes ISTQB et une approche Black-Box.
 
 `Plan de test · Cas de test · Authentification · Catalogue · Panier · Checkout · Rapports d'exécution`
 
-**Automatisation E2E — Playwright + TypeScript**
+**[🎭 E-commerce — Automatisation E2E avec Playwright](https://github.com/matheusandrei/playwright-ecommerce-qa-automation)**
 
-Projet de portfolio en développement visant à automatiser les principaux parcours fonctionnels d'une application Web.
+Projet d'automatisation des tests End-to-End d'une application e-commerce avec Playwright et TypeScript.
 
-`Playwright · TypeScript · Page Object Model · Tests E2E · Régression`
+`Playwright · TypeScript · Tests E2E · Page Object Model · Régression · Assertions`
 
-**Tests API REST — Postman / Playwright**
+**[🔌 QA API Tests — Tests API REST](https://github.com/matheusandrei/qa-api-tests)**
 
-Développement de compétences pratiques en validation d'API REST.
+Projet de tests automatisés d'API REST visant à valider les endpoints, les réponses HTTP et l'intégrité des données.
 
 `Requêtes HTTP · Codes de statut · JSON · Authentification · Validation des réponses`
 
